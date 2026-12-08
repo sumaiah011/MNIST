@@ -6,92 +6,197 @@ A Deep Learning project that recognizes handwritten digits (0–9) using a Convo
 
 MNIST Handwritten Digit Recognition is a Deep Learning project that identifies handwritten digits from images. It uses the MNIST dataset, which contains 70,000 grayscale images of handwritten digits ranging from 0 to 9.
 
-A Convolutional Neural Network (CNN) is developed using TensorFlow and Keras to train the model and predict handwritten digits accurately.
+[Click here to view the project](https://2pm9xwx3qcruqqxmqh6mtv.streamlit.app/)**)
+MNIST Handwritten Digit Recognition System
+Project Overview
+The MNIST Handwritten Digit Recognition System is a Machine Learning project developed to recognize handwritten digits from 0–9 using the famous MNIST dataset. The project uses deep learning techniques to train a model capable of accurately predicting handwritten numbers from image inputs.
+This project demonstrates the implementation of image classification using Python and popular Machine Learning libraries.
 
-## 🎯 Objectives
+Features
 
-- Recognize handwritten digits from 0 to 9.
-- Understand and implement Deep Learning concepts.
-- Build and train a CNN model using TensorFlow and Keras.
-- Predict digits from handwritten images.
 
-## 🛠️ Technologies Used
+Handwritten digit recognition (0–9)
 
-- Python
-- TensorFlow
-- Keras
-- NumPy
-- Matplotlib
-- MNIST Dataset
 
-## 📂 Dataset
+Trained on the MNIST dataset
 
-The MNIST dataset consists of:
-- 60,000 training images.
-- 10,000 testing images.
-- 28 × 28 pixel grayscale images.
-- 10 digit classes (0–9).
 
-## ⚙️ Model Architecture
+Image preprocessing and normalization
 
-The project uses a Convolutional Neural Network (CNN) with the following layers:
 
-1. Input Layer – Accepts 28 × 28 grayscale images.
-2. Convolutional Layer – Extracts image features.
-3. Pooling Layer – Reduces feature dimensions.
-4. Flatten Layer – Converts feature maps into a one-dimensional vector.
-5. Dense Layer – Learns digit patterns.
-6. Output Layer – Predicts one of the 10 digit classes.
+Deep Learning model implementation
 
-## 🚀 Features
 
-- Handwritten digit classification.
-- CNN-based image recognition.
-- Model training and testing.
-- Prediction of digits from input images.
-- Performance evaluation using test data.
+High prediction accuracy
 
-## ▶️ How to Run the Project
 
-1. Clone the repository:
+User-friendly prediction workflow
 
-   ```bash
-   git clone https://github.com/vishnupriyaswargam0612/MNIST-.git
-   ```
 
-2. Navigate to the project folder:
+Data visualization for results and accuracy
 
-   ```bash
-   cd MNIST-
-   ```
 
-3. Install the required libraries:
 
-   ```bash
-   pip install tensorflow numpy matplotlib
-   ```
+Technologies Used
 
-4. Run the Python program or open the Jupyter Notebook and execute the cells.
 
-## 📊 Results
+Python
 
-The trained CNN model learns patterns from handwritten digit images and classifies them into their corresponding digit labels (0–9).
 
-## 💡 Applications
+TensorFlow / Keras
 
-- Handwritten text recognition.
-- Postal code recognition.
-- Digit recognition in scanned documents.
-- Automated form processing.
 
-## 📚 Learning Outcomes
+NumPy
 
-- Understanding CNN architecture.
-- Working with image datasets.
-- Data preprocessing and normalization.
-- Training and evaluating Deep Learning models.
-- Implementing image classification using TensorFlow and Keras.
 
+Matplotlib
+
+
+Scikit-learn
+
+
+Jupyter Notebook / Google Colab
+
+
+
+Dataset
+The project uses the MNIST dataset, which contains:
+
+
+70,000 grayscale images
+
+
+28x28 pixel handwritten digits
+
+
+60,000 training images
+
+
+10,000 testing images
+
+
+Dataset Source:
+MNIST Dataset
+
+Project Workflow
+1. Data Collection
+
+
+Imported the MNIST dataset from Keras datasets.
+
+
+2. Data Preprocessing
+
+
+Normalized pixel values
+
+
+Reshaped image dimensions
+
+
+Converted labels into categorical format
+
+
+3. Model Building
+
+
+Implemented a Deep Neural Network using TensorFlow/Keras
+
+
+Added Dense layers and activation functions
+
+
+4. Model Training
+
+
+Trained the model using training data
+
+
+Evaluated using test data
+
+
+5. Prediction
+
+
+Predicted handwritten digits from image inputs
+
+
+6. Visualization
+
+
+Displayed sample digits and prediction outputs using Matplotlib
+
+
+
+Model Accuracy
+The model achieved high accuracy on the test dataset for handwritten digit classification.
+Example:
+
+
+Training Accuracy: 98%+
+
+
+Testing Accuracy: 97%+
+
+
+
+Folder Structure
+MNIST-Project/│├── dataset/├── models/├── notebooks/├── images/├── app.py├── requirements.txt├── README.md└── mnist_model.h5
+
+Installation and Setup
+Clone the Repository
+git clone https://github.com/your-username/MNIST-Project.gitcd MNIST-Project
+Install Dependencies
+pip install -r requirements.txt
+Run the Project
+python app.py
+
+Sample Output
+
+
+Input: Handwritten digit image
+
+
+Output: Predicted digit with confidence score
+
+
+
+Future Enhancements
+
+
+Deploy as a web application
+
+
+Real-time digit recognition using webcam
+
+
+Improve model accuracy using CNN architecture
+
+
+Add GUI interface for user interaction
+
+
+
+Learning Outcomes
+Through this project, I gained practical knowledge in:
+
+
+Machine Learning concepts
+
+
+Deep Learning basics
+
+
+Neural Networks
+
+
+Image Processing
+
+
+Data preprocessing
+
+
+Model training and evaluation
 ## 👩‍💻 Author
 
 **Sumaiah**
@@ -99,6 +204,9 @@ The trained CNN model learns patterns from handwritten digit images and classifi
 B.Tech – Electronics and Communication Engineering
 
 GitHub: https://github.com/sumaiah011
+
+License
+This project is developed for educational and learning purposes.
 
 ---
 
